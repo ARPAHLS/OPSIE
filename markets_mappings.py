@@ -107,6 +107,8 @@ keyword_mapping = {
         'link': 'LINK-USD', 
         'atom': 'ATOM-USD',
         'xmr': 'XMR-USD', 
+        'xno': 'XNO-USD',
+        'nano': 'XNO-USD',
         'ftm': 'FTM-USD'
     },
 
